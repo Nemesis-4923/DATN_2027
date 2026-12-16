@@ -183,9 +183,9 @@ cd matlab
 - [x] Mô hình MATLAB/Simulink ban đầu
 - [x] Thiết kế và mua khung nhôm 2020
 - [x] Chốt encoder góc con lắc
-- [ ] Chọn động cơ, driver, puli; chốt vi điều khiển và nguồn
-- [ ] Hoàn thiện chi tiết in 3D (gantry, pivot, giá encoder, giá động cơ)
-- [ ] Lắp ráp cơ khí và điện
+- [x] Chọn động cơ, driver, puli; chốt vi điều khiển và nguồn
+- [x] Hoàn thiện chi tiết in 3D (gantry, pivot, giá encoder, giá động cơ)
+- [x] Lắp ráp cơ khí và điện
 - [ ] Kiểm định phần cứng, nhận dạng tham số mô hình
 - [ ] Thiết kế và mô phỏng PID, LQR
 - [ ] Triển khai thực nghiệm, cân bằng được trên mô hình thật
