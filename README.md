@@ -1,14 +1,10 @@
-# Con lắc ngược trên xe đẩy – So sánh PID và LQR
+# Project: Con lắc ngược trên xe đẩy – So sánh PID và LQR
 
 **Cart–Inverted Pendulum: Design, Fabrication and Comparison of PID and LQR Controllers**
-
-Đồ án tốt nghiệp kỹ sư – Đại học Bách khoa Hà Nội (HUST)
-Thời gian thực hiện: 10/2026 – 02/2027
 
 ![Status](https://img.shields.io/badge/status-in%20progress-orange)
 ![Platform](https://img.shields.io/badge/MCU-Arduino%20Mega%202560-blue)
 ![Control](https://img.shields.io/badge/control-PID%20%7C%20LQR-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <!-- Thay bằng ảnh mô hình thật khi hoàn thiện -->
 <!-- ![Mô hình hoàn chỉnh](docs/images/system_overview.jpg) -->
@@ -207,13 +203,4 @@ _Cập nhật sau khi có dữ liệu thực nghiệm: đồ thị đáp ứng g
 - Anderson, B. D. O., Moore, J. B. – *Optimal Control: Linear Quadratic Methods*, Dover, 2007.
 - Open-Source Inverted Pendulum (Hackster.io) – tham khảo cấu hình khung 2020 + trục Ø8.
 
----
 
-## 9. Tác giả
-
-**Đạt** – Sinh viên Đại học Bách khoa Hà Nội
-Giảng viên hướng dẫn: _[tên GVHD]_
-
-## Giấy phép
-
-Phát hành theo giấy phép [MIT](LICENSE).
